@@ -1,0 +1,16 @@
+{
+  "name": "ringske",
+  "displayName": "Ringske",
+  "version": "1.0.0",
+  "description": "Plan your wedding with Ringske, the Flemish wedding planner for guest lists, RSVPs, budget and tasks. Connect its official MCP server so your AI assistant can read and manage your own wedding plan.",
+  "author": {
+    "name": "ElianCodes BV",
+    "email": "hello@elian.codes",
+    "url": "https://ringske.be"
+  },
+  "homepage": "https://ringske.be",
+  "repository": "https://github.com/ElianCodes/ringske-mcp",
+  "license": "MIT",
+  "keywords": ["ringske", "wedding", "wedding-planner", "guest-list", "rsvp", "budget", "mcp", "belgium"],
+  "logo": "assets/logo.svg"
+}

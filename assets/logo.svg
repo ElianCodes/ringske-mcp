@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ringske">
+    <!-- Twee ringen, het merkteken uit de wordmark. De stroke is hier dikker dan
+         in de wordmark (4 op 64 i.p.v. 1.2 op 46): op 16 pixels verdwijnt een
+         dunne lijn in de subpixels en houd je een grijze vlek over. -->
+    <rect width="64" height="64" rx="14" fill="#f2ede4"/>
+    <g fill="none" stroke-width="4">
+        <circle cx="25" cy="34" r="14" stroke="#1a1512"/>
+        <circle cx="39" cy="34" r="14" stroke="#8a4b2a"/>
+    </g>
+</svg>
